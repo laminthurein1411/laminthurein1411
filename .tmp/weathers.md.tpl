@@ -30,7 +30,7 @@ Cloudy
     </tr>
     <tr>
         <th>Wind</th>
-        <td>4 kph</td><td>3.6 kph</td><td>3.6 kph</td><td>2.9 kph</td><td>2.9 kph</td><td>3.2 kph</td><td>3.6 kph</td><td>5 kph</td><td>5 kph</td><td>5.8 kph</td><td>4.7 kph</td><td>3.6 kph</td><td>1.4 kph</td><td>1.1 kph</td><td>2.5 kph</td><td>3.6 kph</td><td>3.2 kph</td><td>3.6 kph</td><td>3.2 kph</td><td>3.6 kph</td><td>4.3 kph</td><td>4.7 kph</td><td>4.3 kph</td><td>3.6 kph</td>
+        <td>4 kph</td><td>3.6 kph</td><td>2.5 kph</td><td>2.9 kph</td><td>2.9 kph</td><td>3.2 kph</td><td>3.6 kph</td><td>5 kph</td><td>5 kph</td><td>5.8 kph</td><td>4.7 kph</td><td>3.6 kph</td><td>1.4 kph</td><td>1.1 kph</td><td>2.5 kph</td><td>3.6 kph</td><td>3.2 kph</td><td>3.6 kph</td><td>3.2 kph</td><td>3.6 kph</td><td>4.3 kph</td><td>4.7 kph</td><td>4.3 kph</td><td>3.6 kph</td>
     </tr>
 </table>
 
@@ -62,4 +62,4 @@ Cloudy
 </table>
 
 
-*Updated at: 2026-12-05T19:47:36Z*
+*Updated at: 2026-12-06T01:25:15Z*
