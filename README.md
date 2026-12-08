@@ -49,7 +49,7 @@
 <div align="center">
 
 
-`Pyay, Myanmar - 07/12/2026`
+`Pyay, Myanmar - 08/12/2026`
 
 <img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"/>
 
@@ -65,19 +65,19 @@ Partly Cloudy
     </tr>
     <tr>
         <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/122.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/149.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td>
+        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td>
     </tr>
     <tr>
         <th>Condition</th>
-        <td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Overcast</td><td width="200px">Overcast</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Sunny</td><td width="200px">Sunny</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Smoky haze</td><td width="200px">Smoky haze</td><td width="200px">Partly Cloudy</td>
+        <td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Sunny</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Clear</td><td width="200px">Partly Cloudy</td>
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>19.6 °C</td><td>19.1 °C</td><td>18.6 °C</td><td>18.5 °C</td><td>18.3 °C</td><td>18 °C</td><td>17.8 °C</td><td>20 °C</td><td>22.1 °C</td><td>23.9 °C</td><td>25.6 °C</td><td>27 °C</td><td>28.3 °C</td><td>28.6 °C</td><td>28.8 °C</td><td>28.9 °C</td><td>27.3 °C</td><td>24.6 °C</td><td>23.2 °C</td><td>22.3 °C</td><td>21.4 °C</td><td>20.5 °C</td><td>19.9 °C</td><td>19.3 °C</td>
+        <td>18.6 °C</td><td>18.1 °C</td><td>17.8 °C</td><td>17.5 °C</td><td>17.3 °C</td><td>16.9 °C</td><td>16.7 °C</td><td>19 °C</td><td>21.4 °C</td><td>23.5 °C</td><td>25.1 °C</td><td>26.6 °C</td><td>27.9 °C</td><td>28.1 °C</td><td>28.3 °C</td><td>28.2 °C</td><td>26.5 °C</td><td>23.9 °C</td><td>22.5 °C</td><td>21.7 °C</td><td>20.8 °C</td><td>20 °C</td><td>19.4 °C</td><td>18.9 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>3.2 kph</td><td>2.5 kph</td><td>1.8 kph</td><td>2.5 kph</td><td>3.2 kph</td><td>3.2 kph</td><td>3.2 kph</td><td>3.2 kph</td><td>2.9 kph</td><td>4 kph</td><td>1.8 kph</td><td>1.1 kph</td><td>2.2 kph</td><td>2.9 kph</td><td>2.9 kph</td><td>2.5 kph</td><td>1.8 kph</td><td>3.6 kph</td><td>0.4 kph</td><td>1.8 kph</td><td>2.9 kph</td><td>4 kph</td><td>3.2 kph</td><td>3.2 kph</td>
+        <td>2.9 kph</td><td>2.5 kph</td><td>2.9 kph</td><td>3.2 kph</td><td>4 kph</td><td>4.3 kph</td><td>4.3 kph</td><td>5 kph</td><td>5.8 kph</td><td>6.5 kph</td><td>6.8 kph</td><td>6.5 kph</td><td>6.8 kph</td><td>6.5 kph</td><td>6.8 kph</td><td>7.2 kph</td><td>5.8 kph</td><td>4.7 kph</td><td>4.7 kph</td><td>5.8 kph</td><td>5.8 kph</td><td>5.8 kph</td><td>5.8 kph</td><td>4.7 kph</td>
     </tr>
 </table>
 
@@ -88,28 +88,28 @@ Partly Cloudy
 <table>
     <tr>
         <th>Date</th>
-        <td>07/12/2026</td><td>08/12/2026</td><td>09/12/2026</td>
+        <td>08/12/2026</td><td>09/12/2026</td><td>10/12/2026</td>
     </tr>
     <tr>
         <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"/></td>
+        <td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"/></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"/></td>
     </tr>
     <tr>
         <th>Condition</th>
-        <td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Sunny</td>
+        <td width="200px">Partly Cloudy</td><td width="200px">Sunny</td><td width="200px">Sunny</td>
     </tr>
     <tr>
         <th>Temperature</th>
-        <td>17.8 -  28.9 °C</td><td>17.2 -  28.4 °C</td><td>16.8 -  28.3 °C</td>
+        <td>16.7 -  28.3 °C</td><td>16.7 -  28.5 °C</td><td>17.5 -  28.3 °C</td>
     </tr>
     <tr>
         <th>Wind</th>
-        <td>4 kph</td><td>6.1 kph</td><td>8.3 kph</td>
+        <td>7.2 kph</td><td>6.5 kph</td><td>12.6 kph</td>
     </tr>
 </table>
 
 
-*Updated at: 2026-12-07T10:53:40Z*
+*Updated at: 2026-12-08T01:07:27Z*
 
 
 #
